@@ -3,9 +3,6 @@
 	Version = "{{TEMPLATE:Version}}"
 	Architecture = "x64"
 
-	# there's an update API at
-	#  https://update.code.visualstudio.com/api/update/win32-x64-archive/stable/2af051012b66169dde0c4dfae3f5ef48f787ff69
-	# but I couldn't figure out how to pull out the hash for a given version
 	Install = @{
 		Url = {"https://update.code.visualstudio.com/$($this.Version)/win32-x64-archive/stable"}
 		Hash = "{{TEMPLATE:Hash}}"
